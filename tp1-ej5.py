@@ -71,7 +71,7 @@ while vida_jugador > 0 and vida_enemigo > 0:
 
 if vida_jugador > 0 and vida_enemigo <= 0:
     print(f"¡VICTORIA! {nombre} ha ganado la batalla.")
-    print("Siiiii!!! Gane!!!")
+    print("Siiiii!!! Gane!!!!")
 elif vida_jugador <= 0:
     print("DERROTA. Has caído en combate.")
-    print("Debo recuperarme... Y tendre mi revancha!!!")
+    print("Debo recuperarme... Y tendre mi revancha!!!!")
